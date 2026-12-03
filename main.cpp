@@ -26,16 +26,36 @@ void midpoint_value() {
     (void)mid;
 }
 
+void sum_range() {
+    int acc = 0;
+    for (int i = 10; i <= 20; ++i) acc += i;
+    (void)acc;
+}
+
+void digit_sum() {
+    int n = 9081;
+    int total = 0;
+    while (n > 0) {
+        total += n % 10;
+        n /= 10;
+    }
+    (void)total;
+}
+
 extern "C" int still_summit();
-extern "C" void still_thicket();
-extern "C" void noble_grove();
+extern "C" void mellow_beacon();
+extern "C" void eager_quartz();
+extern "C" void serene_haven();
 
 int main() {
     merge_text();
     square_value();
     absolute_diff();
     midpoint_value();
-    still_thicket();
-    noble_grove();
+    sum_range();
+    digit_sum();
+    mellow_beacon();
+    eager_quartz();
+    serene_haven();
     return still_summit();
 }
